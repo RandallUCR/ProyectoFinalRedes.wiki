@@ -9,3 +9,5 @@ Para utilizar el programa, debemos iniciar el FTPServer primero, al correrlo, en
 Por parte del servidor, al iniciarlo, en la parte superior debemos indicar nuestro nombre de usuario, contraseña y puerto donde esta el servidor al que deseamos conectar, en caso de algún dato erróneo se le indicará al usuario, una vez logueados podemos subir archivos mediante un file chooser que se desplegará a la hora de subir el archivo, a su vez, cada archivo que subamos podremos observarlo en una lista localizada a la izquierda de la pantalla.
 
 En esta nueva versión del proyecto se implementó la encriptación y desencriptación con algoritmos para aumentar la seguridad de la trasmisión, además se implemento un puntero hacía una carpeta índicada por el cliente, esta se actualizará constantemente hacia el servidor con los archivos que contenga.
+
+Para la utilización del puntero hacía una carpeta primero debemos iniciar sesión y posterior a esto debemos dirigirnos al botón drive, en este nos dará la opción de escoger una carpeta, el contenido de esta será constantemente enviado al servidor FTP y almacenado en la respectiva carpeta del usuario.
